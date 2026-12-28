@@ -1,0 +1,7 @@
+indice.json
+__pycache__/
+*.pyc
+.venv/
+documentos/*
+!documentos/LEIA-ME.md
+!documentos/exemplo-manutencao-trator.md
