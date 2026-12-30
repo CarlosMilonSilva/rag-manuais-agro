@@ -27,7 +27,7 @@ pergunta ──► vetor da pergunta ──► busca os 4 trechos mais parecidos
 
 ## Instalação
 
-> **Windows sem linha de comando:** siga o [passo a passo de instalação](INSTALACAO.md) e abra o programa com dois cliques em `Abrir RAG.bat`. A janela verifica o ambiente, instala o que falta, indexa os documentos e responde perguntas.
+> **Windows sem linha de comando:** dê dois cliques em `Instalar e verificar.bat`. Uma janela confere e instala o que falta (Python, pacotes, Ollama, modelos) e abre o programa, que indexa os documentos e responde perguntas. Detalhes no [passo a passo de instalação](INSTALACAO.md).
 
 1. Instale o Ollama: https://ollama.com/download
 2. Baixe os modelos (uma vez só):

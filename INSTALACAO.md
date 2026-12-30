@@ -2,23 +2,35 @@
 
 Tempo estimado: 20 minutos, a maior parte esperando downloads.
 
-## 1. Instale o Ollama
+## Caminho fácil: o instalador
+
+1. No GitHub, clique no botão verde **Code** → **Download ZIP**. Clique com o botão direito no arquivo baixado → **Extrair tudo**.
+2. Dê dois cliques em **`Instalar e verificar.bat`**.
+3. Abre uma janela com a lista do que precisa: Python, pacotes, Ollama e os dois modelos. Item verde (✔) está pronto; item vermelho (✘) tem um botão ao lado que resolve.
+4. Clique nos botões de cima para baixo. Algumas instalações abrem uma janela preta mostrando o progresso e fecham sozinhas. O Windows pode pedir permissão de administrador.
+5. Quando tudo estiver verde, clique em **Abrir o programa**.
+
+Nas próximas vezes, abra direto pelo **`Abrir RAG.bat`**. Se o instalador não funcionar no seu computador, siga o caminho manual abaixo.
+
+## Caminho manual
+
+### 1. Instale o Ollama
 
 1. Baixe em [ollama.com/download](https://ollama.com/download) e instale.
 2. Deixe o Ollama aberto: ele fica perto do relógio do Windows.
 
-## 2. Instale o Python
+### 2. Instale o Python
 
 1. Baixe o Python 3.12 em [python.org/downloads](https://www.python.org/downloads/).
 2. Na **primeira tela** do instalador, marque **"Add python.exe to PATH"**.
 3. Clique em **Install Now**.
 
-## 3. Baixe este projeto
+### 3. Baixe este projeto
 
 1. No GitHub, clique no botão verde **Code** e depois em **Download ZIP**.
 2. Clique com o botão direito no arquivo baixado e escolha **Extrair tudo**.
 
-## 4. Abra o programa
+### 4. Abra o programa
 
 Dê dois cliques em **`Abrir RAG.bat`**. Abre esta janela:
 
