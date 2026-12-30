@@ -5,3 +5,6 @@ __pycache__/
 documentos/*
 !documentos/LEIA-ME.md
 !documentos/exemplo-manutencao-trator.md
+node_modules/
+package.json
+package-lock.json
